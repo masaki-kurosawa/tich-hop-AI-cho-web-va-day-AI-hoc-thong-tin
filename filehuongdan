@@ -1,0 +1,24 @@
+HƯỚNG DẪN TÍCH HỢP CHATBASE AI VÀO WEBSITE
+
+1. Khởi tạo tài khoản và Chatbot
+- Truy cập Chatbase.co và đăng ký tài khoản.
+- Nhấn vào nút "Build your chatbot" hoặc "Create Chatbot".
+
+2. Huấn luyện AI (Nạp dữ liệu)
+- Files: Tải lên các file PDF, Docx hoặc Text.
+- Website: Nhập đường link website để AI tự động quét nội dung.
+- Text/Q&A: Dán trực tiếp văn bản hoặc tạo cặp câu hỏi - trả lời.
+- Sau khi nạp xong, nhấn "Create Chatbot" để huấn luyện.
+
+3. Tùy chỉnh (Settings & Customization)
+- Model: Chọn GPT-3.5 hoặc GPT-4.
+- Prompt (Chỉ dẫn): Viết mô tả cách AI trả lời (Ví dụ: "Bạn là chuyên gia hỗ trợ kỹ thuật cho dự án mskdns...").
+- Chat Interface: Thay đổi màu sắc, logo và tin nhắn chào mừng.
+
+4. Tích hợp vào Website
+- Vào mục "Embed on Website".
+- Đảm bảo bot ở trạng thái "Public".
+- Sao chép đoạn mã Script.
+- Dán đoạn mã vào bên trong thẻ <head> hoặc trước thẻ đóng </body> của file HTML dự án.
+
+Lưu ý: Thường xuyên nhấn Retrain trong mục Sources khi website cập nhật nội dung mới.
